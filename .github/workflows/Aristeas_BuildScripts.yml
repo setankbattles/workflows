@@ -1,10 +1,7 @@
 name: Aristeas BuildScripts
 on:
+  workflow_call:
   workflow_dispatch:
-  pull_request:
-    branches:
-      - main
-      - stable
 
 jobs:
   BuildMods:

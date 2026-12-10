@@ -1,5 +1,6 @@
 name: Aristeas ForceUploadAll
 on:
+  workflow_call:
   workflow_dispatch:
 
 jobs:
